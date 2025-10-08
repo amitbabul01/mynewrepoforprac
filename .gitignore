@@ -1,0 +1,6 @@
+node_modules/
+.parcel-cache/
+dist/
+tempCodeRunnerFile.js
+package.json
+package-lock.json
